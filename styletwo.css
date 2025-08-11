@@ -1,0 +1,223 @@
+/* CSS Geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+.inicial {
+    background-image: url('https://imagens.ne10.uol.com.br/img/imagens/2018/07/23/c337e4b862_eclipse-lunar.jpg');
+    background-size: cover;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-text h1 {
+    color: #ffcc00;
+    font-size: 60px;
+    text-shadow: 2px 2px 5px #000;
+}
+
+.explicaçaoquatro {
+    background-color: #333;
+    padding: 60px 20px;
+    background-size: cover;
+}
+.explicaçaoquatro .about-maindois {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    text-align: left;
+    margin: auto;
+}
+
+.descriçao {
+    text-align: center;
+    font-size: 30px;
+    height: 100px;
+
+}
+.explicaçaodois {
+    background-color: #333;
+    padding: 60px 20px;
+
+    background-size: cover;
+    background-image: url('download.png');
+}
+.explicaçaodois .about-maindois {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    text-align: left;
+    margin: auto;
+}
+.explicaçaocinco {
+    background-color: #333;
+    padding: 60px 20px;
+    background-size: cover;
+}
+.explicaçaocinco {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    text-align: left;
+    margin: auto;
+}
+.explicaçaoquatro {
+    background-color: #222;
+    padding: 60px 20px;
+    background-size: cover;
+
+}
+.explicaçaoquatro .about-mainquatro {
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse; 
+    justify-content: space-between;
+    gap: 20px;
+    text-align: left;
+    margin: auto;
+}
+.explicaçao {
+    background-color: #333;
+    padding: 60px 20px;
+    text-align: center;
+}
+.title {
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.about-main .about-text {
+    color: #ddd;
+    max-width: 600px;
+    margin: auto;
+}
+.tabelas {
+    background-color: #222;
+    padding: 60px 20px;
+    text-align: center;
+}
+.card {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.card-list {
+    background-color: #444;
+    width: 280px;
+    margin: 15px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.card-image img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.card-imagemaquete img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 25px;
+
+}
+.card-imagemaquete video {
+    border-radius: 25px;
+
+}
+.card-imagedois img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+
+}
+.card-text {
+    padding: 15px;
+    color: white;
+}
+.aparencia {
+    background-color: #333;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.testimony-main .testimony-text {
+    color: #ddd;
+    max-width: 700px;
+    margin: auto;
+    font-style: italic;
+}
+.about-textdois {
+    padding: 20px;
+    border: 2px;
+    border-radius: 8px;
+    color: #ddd;
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 50%;
+}
+.textodoabouttextdois{
+    text-shadow: 1px 1px 9px #000;
+
+}
+.card-listdois {
+    flex: 1;
+    max-width: 50%;
+    display: flex;
+    justify-content: center;
+}
+.inicialaparen {
+    background-image: url('https://imagens.ne10.uol.com.br/img/imagens/2018/07/23/c337e4b862_eclipse-lunar.jpg');
+    background-size: cover;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.fundoDositeCarrinho {
+    BACKGROUND-COLOR: #1f1f1f;
+    display: flex;
+    justify-content: center;
+    padding: 0px 20px;
+    padding-top: 20px;
+    border-radius: 8px;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+.card-imagedois img {
+    width: 100%;
+    height: auto;
+    border-radius: 25px;
+    object-fit: cover;
+}
+.informacoes-container {
+    display: flex;
+    gap: 20px;
+    padding: 40px 20px;
+}
+.explicaçaotres {
+    flex: 1;
+    background-color: #333;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 35px;
+}
+.titletres {
+    font-size: 24px;
+    color: #ffcc00;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.about-texttres {
+    color: #ddd;
+    font-size: 16px;
+    line-height: 1.6;
+}
